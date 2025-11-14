@@ -1,16 +1,55 @@
-# React + Vite
+# React Redux Persist App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React application using Redux for state management and Redux Persist for persisting state across browser reloads.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Built with **React 18** and **Redux Toolkit**
+- **Redux Persist** for automatic state persistence
+- Responsive design with **Tailwind CSS**
+- Component-based architecture
+- Easy to extend for larger projects
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+Make sure you have **Node.js** and **npm/yarn** installed.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+node -v
+npm -v
+
+Install dependencies:
+npm install
+
+Running the App
+npm run dev
+
+Usage
+
+State changes are automatically saved in localStorage.
+
+Reload the page and your data will persist.
+
+Folder Structure
+
+src/
+  components/   # React components
+  redux/        # Redux slices and store
+  App.jsx       # Main App component
+  main.jsx      # Entry point
+  index.css     # Tailwind & global CSS
+
+Technologies Used
+
+React 18
+
+Redux Toolkit
+
+Redux Persist
+
+Tailwind CSS
+
+Vite
+
